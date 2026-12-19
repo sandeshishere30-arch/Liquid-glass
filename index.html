@@ -1699,6 +1699,14 @@ body[data-theme="light"] .preset-dot {
 }
 
   </style>
+
+  <meta name="theme-color" content="#09090f" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="Liquid Glass" />
+  <link rel="manifest" href="./manifest.webmanifest" />
+  <link rel="icon" type="image/svg+xml" href="./icon.svg" />
 </head>
 <body data-theme="dark" data-power="eco" data-view="app">
   <canvas id="bg-canvas" aria-hidden="true"></canvas>
@@ -5419,6 +5427,14 @@ body[data-theme="light"] .preset-dot {
   </main>
   <script>${buildRuntimeJs(state)}
   ${'<' + '/script>'}
+
+<script>
+if ("serviceWorker" in navigator && location.protocol === "https:") {
+  window.addEventListener("load", () => {
+    navigator.serviceWorker.register("./sw.js").catch(() => {});
+  });
+}
+</script>
 </body>
 </html>`;
   }
