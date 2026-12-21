@@ -20,3 +20,6 @@ The repository-level workflow at `.github/workflows/litewallpaper-android.yml` b
 - Video codec support depends on the device; some launchers restrict live-wallpaper audio/video.
 - Rendering uses Android Canvas and MediaPlayer, not the original Windows Direct3D engine.
 - Rotation is implemented in source but still needs device verification.
+
+## Build status
+The GitHub Actions workflow is configured to build a debug APK. Device compatibility still requires testing on the target handset.
